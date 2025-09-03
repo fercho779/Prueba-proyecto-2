@@ -16,5 +16,10 @@ namespace Prueba_proyecto_2
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("prueba github");
+        }
     }
 }
